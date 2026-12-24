@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Drive Backup</title>
+  <meta name="description" content="A private, single-user app that connects its owner's server to the owner's own Google Drive.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Personal Drive Backup</h1>
+    <p class="muted">A private app with one user: its owner.</p>
+  </header>
+  <main>
+    <h2>What it does</h2>
+    <p>This app connects one private server to its owner's own Google Drive. It is used to:</p>
+    <ul>
+      <li>upload encrypted backups to Google Drive and check that they arrived intact,</li>
+      <li>open the owner's Drive files on that server.</li>
+    </ul>
+    <p>The connection is made with <a href="https://rclone.org/">rclone</a>, an open-source tool. This app is not affiliated with rclone or Google.</p>
+
+    <h2>Who can use it</h2>
+    <p>Only the owner, with the owner's own Google account. It is not offered to the public and there is no sign-up.</p>
+
+    <h2>Why it asks for Google Drive access</h2>
+    <p>Access to Drive files is needed to store backups, read them back and show the owner's files on the server. No other Google data is used.</p>
+    <p>Read the <a href="privacy.html">privacy policy</a> for details.</p>
+
+    <section lang="tr">
+      <h2>Türkçe özet</h2>
+      <p>Bu, sahibinin kendi Google Drive hesabını kendi sunucusuna bağlayan kişisel bir uygulamadır. Şifreli yedekleri Drive'a yüklemek ve kendi dosyalarını açmak için kullanılır. Başkalarının kullanımına açık değildir.</p>
+    </section>
+  </main>
+  <footer><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
